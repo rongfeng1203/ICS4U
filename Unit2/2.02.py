@@ -1,0 +1,1 @@
+print(float(0.1)+float(0.2))
