@@ -1,1 +1,2 @@
-print(float(0.1)+float(0.2))
+import math
+print(abs((0.1 + 0.2) - 0.3) < 1e-9)
