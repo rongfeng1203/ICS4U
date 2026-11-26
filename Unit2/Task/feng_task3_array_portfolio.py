@@ -1,18 +1,23 @@
 # Task 3: Arrays of Records
 
-items = [
-    {'name': 'Example A', 'score': 0, 'category': 'Group 1'},
-    {'name': 'Example B', 'score': 0, 'category': 'Group 1'},
-    {'name': 'Example C', 'score': 0, 'category': 'Group 2'},
-    {'name': 'Example D', 'score': 0, 'category': 'Group 2'}
+students = [
+    {'Rina': 'Art', 'score': 87, 'Grade': 'Senior'},
+    {'Teske': 'Calc', 'score': 76, 'Grade': 'Senior'},
+    {'Alexa': 'Chem', 'score': 67, 'Grade': 'Junior'},
+    {'Yuwa': 'Comp Sci', 'score': 78, 'Grade': 'Junior'}
 ]
 
 # Print every record.
-for item in items:
-    print(item)
+for student in students:
+    print(student)
 
 # Find the record with the highest number value.
-
+max = students[0]
+for student in students:
+    if student['score'] > max['score']:
+        max = student
+print(max)
 
 # Update one field in one record.
-
+students[0]['score'] = 90
+print(students[0])
