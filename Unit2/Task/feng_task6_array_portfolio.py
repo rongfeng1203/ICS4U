@@ -15,6 +15,6 @@ def count_matches(data, target):
     total=0
     for item in data:
         if item == target:
-            total+=1
+            total+=1#fixed, used to +1 instead of +=
     # Count every matching value.
     return total 

@@ -11,7 +11,8 @@ def insert_at(arr, size, pos, value):
     arr[pos] = value
     return size +1
 
-insert_at(arr,3,1,25)
+insert_at(arr,3,5,25)
+
 print(arr)
 
 arr=[10, 20, 30, 0, 0]
