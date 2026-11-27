@@ -1,3 +1,4 @@
+# Debug & Question log with ChatGPT: https://chatgpt.com/share/6b08f3d5-611c-83e9-9452-c3b273b3cc2b 
 #Task 1: Number Tools with Arrays
 seconds_list = [3725, 65, 3600]
 
