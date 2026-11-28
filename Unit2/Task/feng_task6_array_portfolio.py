@@ -3,7 +3,7 @@ def find_index(data, target):
     # Precondition: data is a list; target is a value to search for
     # Postcondition: returns the first matching index, or -1 if not found
     for item in range(len(data)):
-        if item == target:
+        if data[item] == target:
             return item
     # Check values one at a time.
     return -1

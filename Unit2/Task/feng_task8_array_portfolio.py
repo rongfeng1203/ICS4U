@@ -15,5 +15,5 @@ def sort_values(values):
     # Increase the counters where appropriate.
 
     return values, comparisons, swaps
-numbers = [5, 2, 8, 1]
+numbers = [1, 2, 3, 4, 5, 6]
 print(sort_values(numbers))

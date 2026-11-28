@@ -11,10 +11,10 @@ def binary_search(sorted_data, target):
         if sorted_data[mid] == target:
             return mid
         elif target > sorted_data[mid]:
-            low=mid+1
+            low=mid+1#upper half
         else:
-            high=mid-1
-    return -1
+            high=mid-1#lower half
+    return -1#important
     # Add the binary search steps from class.
 result = binary_search(sorted_data, 35)
 

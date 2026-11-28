@@ -38,6 +38,6 @@ for row in grid:
 # Update only cells that meet a rule.
 for row in grid:
     for col in range(len(row)):#fixed, used to write for col in row, which loops row instead of col
-        if row[col]>=0:
-            row[col]+1
+        if row[col]>=10:
+            row[col]+=1
 print(grid)
