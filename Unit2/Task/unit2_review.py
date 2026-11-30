@@ -59,7 +59,40 @@ def linear_search(data,target):
     return -1
 #Write code that inserts 25 at position 1 into a fixed-capacity array, checking position and capacity first.
 
+arr=[]
+def insertion(arr,pos,cap,value):
+    if cap>len(arr) and bool(arr[pos]):
+        for i in range(pos,len(arr)-1,-1):
+            arr[i]=arr[i+1]
+        arr[pos]=value
+    print(arr)
+
+
 #Write binary_search(sorted_data, target) with precondition and postcondition comments.
+def binary_search(sorted_data, target):
+    #Precondition: a valid list named sorted_data that is sorted
+    #Postcondition: returns index of the target match
+    low=0
+    high=len(sorted_data)-1
+    while low<=high:
+        mid=(low+high)//2
+        if sorted_data[mid]==target:
+            return mid
+        elif sorted_data[mid]<target:
+            low=mid+1
+        else:
+            low=mid-1
+    return -1
+
 #Write insertion sort or selection sort as a function. Test all inputs.
     #Add comparison and swap or shift counters to a sort. Record the counts for a sorted and reverse-order list of five values.
+
+
 #Write bubble sort
+sorted_data=[]
+def bubble_sort(sorted_data):
+    for i in range (len(sorted_data)):
+        for j in range ((len(sorted_data)-1-i)):#this line confused
+            if sorted_data[j]>sorted_data[j+1]:
+                sorted_data[j], sorted_data[j+1] = sorted_data[j+1], sorted_data[j]
+    print(sorted_data)

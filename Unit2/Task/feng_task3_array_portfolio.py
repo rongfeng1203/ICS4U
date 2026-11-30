@@ -1,10 +1,10 @@
 # Task 3: Arrays of Records
 
 students = [
-    {'Rina': 'Art', 'score': 87, 'Grade': 'Senior'},
-    {'Teske': 'Calc', 'score': 76, 'Grade': 'Senior'},
-    {'Alexa': 'Chem', 'score': 67, 'Grade': 'Junior'},
-    {'Yuwa': 'Comp Sci', 'score': 78, 'Grade': 'Junior'}
+    {'class': 'Art', 'score': 87, 'grade': 'Senior'},
+    {'class': 'Calc', 'score': 76, 'grade': 'Senior'},
+    {'class': 'Chem', 'score': 67, 'grade': 'Junior'},
+    {'class': 'Comp Sci', 'score': 78, 'grade': 'Junior'}
 ]
 
 # Print every record.
